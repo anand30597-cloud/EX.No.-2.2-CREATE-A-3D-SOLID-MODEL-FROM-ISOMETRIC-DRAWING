@@ -106,6 +106,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 Output:
 
+[EX_NO_2.2 Drawing(ANAND).pdf](https://github.com/user-attachments/files/35918610/EX_NO_2.2.Drawing.ANAND.pdf)
+
+
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
 
